@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "version": 2,
-  "last_updated": "2026-11-30T18:57:36.942159+00:00",
+  "last_updated": "2026-12-01T09:49:09.919769+00:00",
   "location": {
     "name": "L'Ametlla de Mar - Zona Gàbies",
     "min_lat": 40.8,
@@ -17,123 +17,68 @@
     40
   ],
   "period": {
-    "start": "2026-11-27",
-    "end": "2026-12-05"
+    "start": "2026-11-28",
+    "end": "2026-12-06"
   },
   "current": {
     "surface": {
-      "temperature": 17.65,
-      "salinity": 37.73,
-      "current_speed": 0.04,
-      "current_direction": 180.0,
+      "temperature": 17.61,
+      "salinity": 37.76,
+      "current_speed": 0.041,
+      "current_direction": 194.0,
       "current_direction_label": "S",
-      "oxygen": 232.19,
-      "chlorophyll": 0.13,
-      "nitrate": 0.62,
-      "phosphate": 0.02
+      "oxygen": 232.39,
+      "chlorophyll": 0.12,
+      "nitrate": 1.08,
+      "phosphate": 0.03
     },
     "10m": {
-      "temperature": 17.65,
-      "salinity": 37.76,
+      "temperature": 17.61,
+      "salinity": 37.78,
       "current_speed": 0.028,
       "current_direction": 225.0,
       "current_direction_label": "SO",
-      "oxygen": 232.09,
-      "chlorophyll": 0.13,
-      "nitrate": 0.66,
+      "oxygen": 232.32,
+      "chlorophyll": 0.12,
+      "nitrate": 0.84,
       "phosphate": 0.02
     },
     "20m": {
-      "temperature": 17.65,
-      "salinity": 37.75,
+      "temperature": 17.6,
+      "salinity": 37.78,
       "current_speed": 0.014,
       "current_direction": 225.0,
       "current_direction_label": "SO",
-      "oxygen": 231.9,
+      "oxygen": 232.19,
       "chlorophyll": 0.12,
-      "nitrate": 0.62,
+      "nitrate": 0.64,
       "phosphate": 0.02
     },
     "30m": {
-      "temperature": 17.75,
-      "salinity": 37.83,
-      "current_speed": 0.014,
-      "current_direction": 135.0,
+      "temperature": 17.73,
+      "salinity": 37.81,
+      "current_speed": 0.022,
+      "current_direction": 116.6,
       "current_direction_label": "SE",
-      "oxygen": 232.06,
+      "oxygen": 232.22,
       "chlorophyll": 0.12,
-      "nitrate": 0.53,
+      "nitrate": 0.55,
       "phosphate": 0.02
     },
     "40m": {
-      "temperature": 17.74,
+      "temperature": 17.77,
       "salinity": 38.04,
-      "current_speed": 0.0,
+      "current_speed": 0.01,
       "current_direction": 180.0,
       "current_direction_label": "S",
-      "oxygen": 240.17,
+      "oxygen": 240.14,
       "chlorophyll": 0.13,
-      "nitrate": 0.27,
+      "nitrate": 0.28,
       "phosphate": 0.02
     }
   },
-  "mixed_layer_depth": 22.94,
+  "mixed_layer_depth": 24.32,
   "daily": [
-    {
-      "date": "2026-11-27",
-      "is_forecast": false,
-      "surface": {
-        "temperature": 18.42,
-        "salinity": 37.7,
-        "current_speed": 0.032,
-        "current_direction": 108.4,
-        "oxygen": 231.95,
-        "chlorophyll": 0.18,
-        "nitrate": 1.31,
-        "phosphate": 0.04
-      },
-      "10m": {
-        "temperature": 18.42,
-        "salinity": 37.73,
-        "current_speed": 0.0,
-        "current_direction": 180.0,
-        "oxygen": 231.96,
-        "chlorophyll": 0.18,
-        "nitrate": 1.29,
-        "phosphate": 0.04
-      },
-      "20m": {
-        "temperature": 18.41,
-        "salinity": 37.86,
-        "current_speed": 0.02,
-        "current_direction": 270.0,
-        "oxygen": 233.42,
-        "chlorophyll": 0.17,
-        "nitrate": 1.16,
-        "phosphate": 0.03
-      },
-      "30m": {
-        "temperature": 18.06,
-        "salinity": 38.02,
-        "current_speed": 0.022,
-        "current_direction": 153.4,
-        "oxygen": 243.97,
-        "chlorophyll": 0.14,
-        "nitrate": 0.4,
-        "phosphate": 0.02
-      },
-      "40m": {
-        "temperature": 16.87,
-        "salinity": 38.07,
-        "current_speed": 0.02,
-        "current_direction": 180.0,
-        "oxygen": 242.64,
-        "chlorophyll": 0.15,
-        "nitrate": 0.35,
-        "phosphate": 0.03
-      },
-      "mixed_layer_depth": 16.4
-    },
     {
       "date": "2026-11-28",
       "is_forecast": false,
@@ -301,7 +246,7 @@
     },
     {
       "date": "2026-12-01",
-      "is_forecast": true,
+      "is_forecast": false,
       "surface": {
         "temperature": 17.87,
         "salinity": 37.52,
@@ -573,6 +518,61 @@
         "phosphate": 0.02
       },
       "mixed_layer_depth": 22.94
+    },
+    {
+      "date": "2026-12-06",
+      "is_forecast": true,
+      "surface": {
+        "temperature": 17.61,
+        "salinity": 37.76,
+        "current_speed": 0.041,
+        "current_direction": 194.0,
+        "oxygen": 232.39,
+        "chlorophyll": 0.12,
+        "nitrate": 1.08,
+        "phosphate": 0.03
+      },
+      "10m": {
+        "temperature": 17.61,
+        "salinity": 37.78,
+        "current_speed": 0.028,
+        "current_direction": 225.0,
+        "oxygen": 232.32,
+        "chlorophyll": 0.12,
+        "nitrate": 0.84,
+        "phosphate": 0.02
+      },
+      "20m": {
+        "temperature": 17.6,
+        "salinity": 37.78,
+        "current_speed": 0.014,
+        "current_direction": 225.0,
+        "oxygen": 232.19,
+        "chlorophyll": 0.12,
+        "nitrate": 0.64,
+        "phosphate": 0.02
+      },
+      "30m": {
+        "temperature": 17.73,
+        "salinity": 37.81,
+        "current_speed": 0.022,
+        "current_direction": 116.6,
+        "oxygen": 232.22,
+        "chlorophyll": 0.12,
+        "nitrate": 0.55,
+        "phosphate": 0.02
+      },
+      "40m": {
+        "temperature": 17.77,
+        "salinity": 38.04,
+        "current_speed": 0.01,
+        "current_direction": 180.0,
+        "oxygen": 240.14,
+        "chlorophyll": 0.13,
+        "nitrate": 0.28,
+        "phosphate": 0.02
+      },
+      "mixed_layer_depth": 24.32
     }
   ],
   "units": {
