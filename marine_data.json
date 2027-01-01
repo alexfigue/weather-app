@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "version": 2,
-  "last_updated": "2027-01-01T01:51:30.800284+00:00",
+  "last_updated": "2027-01-01T14:49:43.396013+00:00",
   "location": {
     "name": "L'Ametlla de Mar - Zona Gàbies",
     "min_lat": 40.8,
@@ -22,7 +22,7 @@
   },
   "current": {
     "surface": {
-      "temperature": 14.9,
+      "temperature": 14.93,
       "salinity": 38.12,
       "current_speed": 0.15,
       "current_direction": 176.2,
@@ -33,7 +33,7 @@
       "phosphate": 0.01
     },
     "10m": {
-      "temperature": 14.9,
+      "temperature": 14.93,
       "salinity": 38.12,
       "current_speed": 0.104,
       "current_direction": 196.7,
@@ -44,7 +44,7 @@
       "phosphate": 0.01
     },
     "20m": {
-      "temperature": 14.9,
+      "temperature": 14.93,
       "salinity": 38.12,
       "current_speed": 0.076,
       "current_direction": 203.2,
@@ -66,7 +66,7 @@
       "phosphate": 0.01
     },
     "40m": {
-      "temperature": 15.1,
+      "temperature": 15.06,
       "salinity": 38.12,
       "current_speed": 0.051,
       "current_direction": 191.3,
@@ -193,7 +193,7 @@
       "date": "2026-12-31",
       "is_forecast": false,
       "surface": {
-        "temperature": 15.59,
+        "temperature": 15.58,
         "salinity": 38.1,
         "current_speed": 0.05,
         "current_direction": 143.1,
@@ -203,7 +203,7 @@
         "phosphate": 0.01
       },
       "10m": {
-        "temperature": 15.59,
+        "temperature": 15.58,
         "salinity": 38.1,
         "current_speed": 0.022,
         "current_direction": 206.6,
@@ -213,7 +213,7 @@
         "phosphate": 0.01
       },
       "20m": {
-        "temperature": 15.59,
+        "temperature": 15.58,
         "salinity": 38.11,
         "current_speed": 0.014,
         "current_direction": 225.0,
@@ -233,7 +233,7 @@
         "phosphate": 0.01
       },
       "40m": {
-        "temperature": 15.72,
+        "temperature": 15.71,
         "salinity": 38.11,
         "current_speed": 0.0,
         "current_direction": 0.0,
@@ -248,7 +248,7 @@
       "date": "2027-01-01",
       "is_forecast": false,
       "surface": {
-        "temperature": 15.49,
+        "temperature": 15.47,
         "salinity": 38.11,
         "current_speed": 0.054,
         "current_direction": 158.2,
@@ -258,7 +258,7 @@
         "phosphate": 0.01
       },
       "10m": {
-        "temperature": 15.49,
+        "temperature": 15.47,
         "salinity": 38.11,
         "current_speed": 0.032,
         "current_direction": 198.4,
@@ -268,7 +268,7 @@
         "phosphate": 0.01
       },
       "20m": {
-        "temperature": 15.49,
+        "temperature": 15.47,
         "salinity": 38.11,
         "current_speed": 0.022,
         "current_direction": 206.6,
@@ -278,7 +278,7 @@
         "phosphate": 0.01
       },
       "30m": {
-        "temperature": 15.57,
+        "temperature": 15.56,
         "salinity": 38.11,
         "current_speed": 0.022,
         "current_direction": 243.4,
@@ -288,7 +288,7 @@
         "phosphate": 0.01
       },
       "40m": {
-        "temperature": 15.65,
+        "temperature": 15.64,
         "salinity": 38.1,
         "current_speed": 0.014,
         "current_direction": 225.0,
@@ -303,7 +303,7 @@
       "date": "2027-01-02",
       "is_forecast": true,
       "surface": {
-        "temperature": 15.38,
+        "temperature": 15.37,
         "salinity": 38.1,
         "current_speed": 0.04,
         "current_direction": 90.0,
@@ -313,7 +313,7 @@
         "phosphate": 0.01
       },
       "10m": {
-        "temperature": 15.38,
+        "temperature": 15.37,
         "salinity": 38.11,
         "current_speed": 0.02,
         "current_direction": 0.0,
@@ -323,7 +323,7 @@
         "phosphate": 0.01
       },
       "20m": {
-        "temperature": 15.38,
+        "temperature": 15.37,
         "salinity": 38.11,
         "current_speed": 0.022,
         "current_direction": 333.4,
@@ -333,7 +333,7 @@
         "phosphate": 0.01
       },
       "30m": {
-        "temperature": 15.46,
+        "temperature": 15.44,
         "salinity": 38.11,
         "current_speed": 0.022,
         "current_direction": 333.4,
@@ -343,7 +343,7 @@
         "phosphate": 0.01
       },
       "40m": {
-        "temperature": 15.56,
+        "temperature": 15.55,
         "salinity": 38.11,
         "current_speed": 0.036,
         "current_direction": 326.3,
@@ -358,7 +358,7 @@
       "date": "2027-01-03",
       "is_forecast": true,
       "surface": {
-        "temperature": 15.22,
+        "temperature": 15.21,
         "salinity": 38.11,
         "current_speed": 0.095,
         "current_direction": 161.6,
@@ -368,7 +368,7 @@
         "phosphate": 0.01
       },
       "10m": {
-        "temperature": 15.22,
+        "temperature": 15.21,
         "salinity": 38.11,
         "current_speed": 0.051,
         "current_direction": 191.3,
@@ -378,7 +378,7 @@
         "phosphate": 0.01
       },
       "20m": {
-        "temperature": 15.22,
+        "temperature": 15.21,
         "salinity": 38.11,
         "current_speed": 0.042,
         "current_direction": 225.0,
@@ -388,7 +388,7 @@
         "phosphate": 0.01
       },
       "30m": {
-        "temperature": 15.32,
+        "temperature": 15.3,
         "salinity": 38.11,
         "current_speed": 0.04,
         "current_direction": 270.0,
@@ -398,7 +398,7 @@
         "phosphate": 0.01
       },
       "40m": {
-        "temperature": 15.41,
+        "temperature": 15.4,
         "salinity": 38.11,
         "current_speed": 0.04,
         "current_direction": 270.0,
@@ -413,7 +413,7 @@
       "date": "2027-01-04",
       "is_forecast": true,
       "surface": {
-        "temperature": 15.11,
+        "temperature": 15.1,
         "salinity": 38.12,
         "current_speed": 0.05,
         "current_direction": 143.1,
@@ -423,7 +423,7 @@
         "phosphate": 0.01
       },
       "10m": {
-        "temperature": 15.11,
+        "temperature": 15.1,
         "salinity": 38.12,
         "current_speed": 0.022,
         "current_direction": 206.6,
@@ -433,7 +433,7 @@
         "phosphate": 0.01
       },
       "20m": {
-        "temperature": 15.11,
+        "temperature": 15.1,
         "salinity": 38.12,
         "current_speed": 0.022,
         "current_direction": 243.4,
@@ -443,7 +443,7 @@
         "phosphate": 0.01
       },
       "30m": {
-        "temperature": 15.24,
+        "temperature": 15.22,
         "salinity": 38.11,
         "current_speed": 0.02,
         "current_direction": 270.0,
@@ -453,7 +453,7 @@
         "phosphate": 0.01
       },
       "40m": {
-        "temperature": 15.32,
+        "temperature": 15.31,
         "salinity": 38.11,
         "current_speed": 0.02,
         "current_direction": 270.0,
@@ -468,7 +468,7 @@
       "date": "2027-01-05",
       "is_forecast": true,
       "surface": {
-        "temperature": 14.99,
+        "temperature": 15.01,
         "salinity": 38.12,
         "current_speed": 0.073,
         "current_direction": 164.1,
@@ -478,7 +478,7 @@
         "phosphate": 0.01
       },
       "10m": {
-        "temperature": 14.99,
+        "temperature": 15.01,
         "salinity": 38.13,
         "current_speed": 0.051,
         "current_direction": 191.3,
@@ -488,7 +488,7 @@
         "phosphate": 0.01
       },
       "20m": {
-        "temperature": 14.99,
+        "temperature": 15.01,
         "salinity": 38.13,
         "current_speed": 0.041,
         "current_direction": 194.0,
@@ -508,7 +508,7 @@
         "phosphate": 0.01
       },
       "40m": {
-        "temperature": 15.2,
+        "temperature": 15.19,
         "salinity": 38.12,
         "current_speed": 0.051,
         "current_direction": 191.3,
@@ -523,7 +523,7 @@
       "date": "2027-01-06",
       "is_forecast": true,
       "surface": {
-        "temperature": 14.9,
+        "temperature": 14.93,
         "salinity": 38.12,
         "current_speed": 0.15,
         "current_direction": 176.2,
@@ -533,7 +533,7 @@
         "phosphate": 0.01
       },
       "10m": {
-        "temperature": 14.9,
+        "temperature": 14.93,
         "salinity": 38.12,
         "current_speed": 0.104,
         "current_direction": 196.7,
@@ -543,7 +543,7 @@
         "phosphate": 0.01
       },
       "20m": {
-        "temperature": 14.9,
+        "temperature": 14.93,
         "salinity": 38.12,
         "current_speed": 0.076,
         "current_direction": 203.2,
@@ -563,7 +563,7 @@
         "phosphate": 0.01
       },
       "40m": {
-        "temperature": 15.1,
+        "temperature": 15.06,
         "salinity": 38.12,
         "current_speed": 0.051,
         "current_direction": 191.3,
